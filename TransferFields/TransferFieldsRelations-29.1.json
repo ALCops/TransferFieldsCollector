@@ -10649,49 +10649,63 @@
       "target": "Sales Cr.Memo Header",
       "targetNamespace": "Microsoft.Sales.History",
       "targetObjectId": 114,
-      "foundInExtensions": {
-        "appId": "437dbf0e-84ff-417a-965d-ed2bb9650972",
-        "name": "Base Application",
-        "publisher": "Microsoft",
-        "countries": [
-          "at",
-          "au",
-          "be",
-          "ca",
-          "ch",
-          "cz",
-          "de",
-          "dk",
-          "es",
-          "fi",
-          "fr",
-          "gb",
-          "in",
-          "is",
-          "it",
-          "mx",
-          "nl",
-          "no",
-          "nz",
-          "se",
-          "us",
-          "w1"
-        ],
-        "foundInObjects": [
-          {
-            "foundInObjectQualified": "Microsoft.Sales.History.PostSales-Delete",
-            "foundInMethod": "InitDeleteHeader"
-          },
-          {
-            "foundInObjectQualified": "Microsoft.Sales.Posting.Sales-Post",
-            "foundInMethod": "InsertCrMemoHeader"
-          },
-          {
-            "foundInObjectQualified": "Microsoft.Sales.Posting.Sales-Post Prepayments",
-            "foundInMethod": "InsertSalesCrMemoHeader"
-          }
-        ]
-      }
+      "foundInExtensions": [
+        {
+          "appId": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+          "name": "Base Application",
+          "publisher": "Microsoft",
+          "countries": [
+            "at",
+            "au",
+            "be",
+            "ca",
+            "ch",
+            "cz",
+            "de",
+            "dk",
+            "es",
+            "fi",
+            "fr",
+            "gb",
+            "in",
+            "is",
+            "it",
+            "mx",
+            "nl",
+            "no",
+            "nz",
+            "se",
+            "us",
+            "w1"
+          ],
+          "foundInObjects": [
+            {
+              "foundInObjectQualified": "Microsoft.Sales.History.PostSales-Delete",
+              "foundInMethod": "InitDeleteHeader"
+            },
+            {
+              "foundInObjectQualified": "Microsoft.Sales.Posting.Sales-Post",
+              "foundInMethod": "InsertCrMemoHeader"
+            },
+            {
+              "foundInObjectQualified": "Microsoft.Sales.Posting.Sales-Post Prepayments",
+              "foundInMethod": "InsertSalesCrMemoHeader"
+            }
+          ]
+        },
+        {
+          "appId": "e1966889-b5fb-4fda-a84c-ea71b590e1a9",
+          "name": "PEPPOL",
+          "publisher": "Microsoft",
+          "countries": "w1",
+          "foundInObjects": [
+            {
+              "foundInObjectQualified": "Microsoft.Peppol.Sales Cr.Memo - PEPPOL30",
+              "foundInMethod": "OnBeforePassVariable"
+            }
+          ]
+        }
+      ]
     },
     {
       "source": "Sales Header",
